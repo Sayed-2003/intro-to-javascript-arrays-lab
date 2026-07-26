@@ -196,12 +196,6 @@ for (let i = 0; i < nums.length; i++) {
       buzz.push(nums[i])
    }
 
-   
-
-  
-
-  
-
 }
 
 console.log('Exercise 12 Results:');
